@@ -1,0 +1,8 @@
+2026-04-21 14:50:33,761 - INFO - Job started
+2026-04-21 14:50:33,767 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-21 14:50:33,768 - ERROR - Error occurred: Input file data.csv not found
+2026-04-21 15:09:38,991 - INFO - Job started
+2026-04-21 15:09:38,992 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-21 15:09:39,019 - INFO - Loaded dataset with 100 rows
+2026-04-21 15:09:39,022 - INFO - Rolling mean and signal generation complete
+2026-04-21 15:09:39,025 - INFO - Job finished successfully
